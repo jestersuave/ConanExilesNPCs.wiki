@@ -2,7 +2,7 @@ The faction system is a work in progress. The idea is that there are three facti
 
 # The Fools
 
-The fools are headed up by Jester Suave, their fearless faction leader. Jester Suave is quite taken with himself and likes to hear your opinion on his looks, as long as it's a good one. There are various times when he likes to break the fourth wall or mention something unknown to current Conan timeframe. 
+The Fools are headed up by Jester Suave, their fearless faction leader. Jester Suave is quite taken with himself and likes to hear your opinion on his looks, as long as it's a good one. There are various times when he likes to break the fourth wall or mention something unknown to current Conan timeframe. 
 Each member of the Fools is typically given the surname of Jester. Each person has their own unique last name to go along with it that loosely explains their function or capability.
 
 ## Interactions with other Factions
