@@ -11,4 +11,4 @@ This will house some information on each Thespian created with a Mushi Editor.
 **Quests:**
 
 * [Momma](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Momma)
-* Ken
+* [Ken](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Ken)
