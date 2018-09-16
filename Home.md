@@ -16,7 +16,7 @@ This will house some information on each Thespian created with a Mushi Editor. T
 
 * [Water Cooker](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Momma)
 
-**Quests by Speculiar:**
+**[Quests by Speculiar](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Speculiar):**
 
 * Quest Giver C
 * Hiding Person
