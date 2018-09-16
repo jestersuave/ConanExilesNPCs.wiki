@@ -6,4 +6,4 @@ Jester is the leader of the Fools. He's quite taken with himself and likes to he
 
 **Syndicate** - Seeks validation about his vanity
 
-**Ronin **- Seeks validation about his vanity
+**Ronin**- Seeks validation about his vanity
