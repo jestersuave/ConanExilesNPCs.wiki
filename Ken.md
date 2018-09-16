@@ -1,0 +1,3 @@
+Ken wants to find his brother who left for Sepermaru to trade.
+
+Player options for response are to accept the quest to find his brother, or convince him to take his brother's wife.
