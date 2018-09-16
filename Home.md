@@ -1,6 +1,6 @@
-# Welcome to the SupremeExilesNPCs wiki!
+# Welcome to the Conan Exiles NPC wiki!
 
-This will house some information on each Thespian created with a Mushi Editor.
+This will house some information on each Thespian created with a Mushi Editor. These NPCs are created by the community, and credit is given in the descriptions of each Thespian's wiki entry. For additional Mushi script shares you can join the Pippi Discord.
 
 **Faction Leaders:**
 
