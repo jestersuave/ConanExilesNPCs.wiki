@@ -6,7 +6,7 @@ This will house some information on each Thespian created with a Mushi Editor.
 
 * [Adghar Ernindes](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Adghar-Ernindes)
 * [Jester Suave](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Jester-Suave)
-* Raiko
+* [Raiko](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Raiko)
 
 **Quests:**
 
