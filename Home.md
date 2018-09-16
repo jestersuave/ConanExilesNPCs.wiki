@@ -22,3 +22,6 @@ This will house some information on each Thespian created with a Mushi Editor. T
 * Hiding Person
 * Master Cook
 * Assassin Galleon
+* Quest Giver D
+* Under Cover Spy
+* Hungry Field Spy
