@@ -27,3 +27,10 @@ These were Speculiar's better half's idea!
 
 - [Scavenger Hunt](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Speculiar/Scavenger%20Hunt/Scavenger_Hunt.txt)
 - [List of Scavenger Hunt items](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Speculiar/Scavenger%20Hunt/Scav_9-2_Items.txt)
+
+## Hide and Seek
+
+My wife wanted me to make her a Hide and Seek event. So these are the two scripts. One for the giver and one for the hider.  We set the number of hiders to 10. Each hider has a different key item to hand to people that find them. Those items are used in Egress doors leading to the 1st, 2nd, and 3rd place portals.
+
+- [Giver Code](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Speculiar/Hide%20and%20Seek/Giver_Code.txt)
+- [Hider Code](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Speculiar/Hide%20and%20Seek/Hider_Code.txt)
