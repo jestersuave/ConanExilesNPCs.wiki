@@ -2,11 +2,11 @@
 
 This will house some information on each Thespian created with a Mushi Editor. These NPCs are created by the community, and credit is given in the descriptions of each Thespian's wiki entry. For additional Mushi script shares you can join the [Pippi Discord](https://discord.gg/u8XPW9Z).
 
-**[Factions by JesterSuave](https://github.com/jestersuave/ConanExilesNPCs/wiki/Factions-by-JesterSuave):**
+**Factions by JesterSuave:**
 
-* [Adghar Ernindes](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Factions%20by%20Jester/Adghar_SyndicateLeader.txt)
-* [Jester Suave](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Factions%20by%20Jester/Jester_FactionLeader.txt)
-* [Raiko](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Factions%20by%20Jester/Raiko_RoninLeader.txt)
+* Adghar Ernindes
+* Jester Suave
+* Raiko
 
 **Quests by JesterSuave:**
 
@@ -16,7 +16,7 @@ This will house some information on each Thespian created with a Mushi Editor. T
 
 * [Water Cooker](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Momma)
 
-**[Quests by Speculiar](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Speculiar):**
+**Quests by Speculiar:**
 
 * Quest Giver C
 * Hiding Person
