@@ -1,3 +1,5 @@
+For more information, join the [Just Us League Server](https://discord.gg/48bvbSD) Discord
+
 This one requires three thespians. One to be the quest giver, one to be outside of the summoning place, and one inside the summoning place that is dark skinned and dressed like all the others there.
 
 * Quest Giver D
