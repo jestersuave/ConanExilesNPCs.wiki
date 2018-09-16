@@ -23,5 +23,7 @@ This next set is used in conjunction with the previous set. It's set up so that 
 
 On my server we do scavenger hunts during the week so people can get loyalty tokens and gold coins from the AOC mod. These links go to The items along with a link to recipe locations. Then the link to the code for the Quest giver/item receiver.  Of course you can go in and change the items to whatever you want.
 
+These were Speculiar's better half's idea!
+
 - [Scavenger Hunt](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Speculiar/Scavenger%20Hunt/Scavenger_Hunt.txt)
 - [List of Scavenger Hunt items](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Speculiar/Scavenger%20Hunt/Scav_9-2_Items.txt)
