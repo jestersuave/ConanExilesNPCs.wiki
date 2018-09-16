@@ -22,9 +22,9 @@ The Ronin are lead by Raiko, a very cautious, intelligent and good-natured man.
 
 Should a member of another faction approach and talk to Raiko, he will react in the following way:
 
-* **Syndicate **- Disgusted by their ways. Will give them a chance to "regain their honour" by killing them. Have an NPC spawner nearby
+* **Syndicate**- Disgusted by their ways. Will give them a chance to "regain their honour" by killing them. Have an NPC spawner nearby
 
-* **Fools **- Always welcome in his walls. They benefit each other in their trade relationship.
+* **Fools**- Always welcome in his walls. They benefit each other in their trade relationship.
 
 # The Syndicate
 
