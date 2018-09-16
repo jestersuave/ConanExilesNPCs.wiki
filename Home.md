@@ -5,7 +5,7 @@ This will house some information on each Thespian created with a Mushi Editor.
 **Faction Leaders:**
 
 * [Adghar Ernindes](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Adghar-Ernindes)
-* Jester Suave
+* [Jester Suave](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Jester-Suave)
 * Raiko
 
 **Quests:**
