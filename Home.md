@@ -2,7 +2,7 @@
 
 This will house some information on each Thespian created with a Mushi Editor. These NPCs are created by the community, and credit is given in the descriptions of each Thespian's wiki entry. For additional Mushi script shares you can join the [Pippi Discord](https://discord.gg/u8XPW9Z).
 
-**Factions by JesterSuave:**
+**[Factions by JesterSuave](https://github.com/jestersuave/ConanExilesNPCs/wiki/Factions-by-JesterSuave):**
 
 * Adghar Ernindes
 * Jester Suave
