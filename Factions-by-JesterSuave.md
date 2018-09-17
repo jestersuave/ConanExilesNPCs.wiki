@@ -1,5 +1,8 @@
 The faction system is a work in progress. The idea is that there are three factions, 2 that are at odds with each other, and one mostly neutral that can get along moderately with both.
 
+### The Faction Judge Jar'el
+This is the first person players will interact with in order to choose a faction they'd like to join. He will give a short synopsis on each faction and then allow them to choose, verifying that they are sure.
+
 # The Fools
 
 The Fools are headed up by Jester Suave, their fearless faction leader. Jester Suave is quite taken with himself and likes to hear your opinion on his looks, as long as it's a good one. There are various times when he likes to break the fourth wall or mention something unknown to current Conan timeframe. 
