@@ -25,3 +25,8 @@ This will house some information on each Thespian created with a Mushi Editor. T
 * Quest Giver D
 * Under Cover Spy
 * Hungry Field Spy
+
+**[Quests by Firespark81](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Firespark81)**
+
+* Arena Master
+* Door Keeper
