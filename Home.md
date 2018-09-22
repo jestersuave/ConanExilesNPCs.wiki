@@ -8,13 +8,14 @@ This will house some information on each Thespian created with a Mushi Editor. T
 * Jester Suave
 * Raiko
 
-**Quests by JesterSuave:**
+**[Quests by JesterSuave](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Jester):**
 
-* [Ken](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Ken)
+* Ken
+* Khorg
 
-**Quests by Powermogri2001:**
+**[Quests by Powermogri2001](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Powermogri2001):**
 
-* [Water Cooker](https://github.com/jestersuave/SupremeExilesNPCs/wiki/Momma)
+* Momma the Water Cooker
 
 **[Quests by Speculiar](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Speculiar):**
 
