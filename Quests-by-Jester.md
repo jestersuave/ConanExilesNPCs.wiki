@@ -9,3 +9,7 @@ Player options for response are to accept the quest to find his brother, or conv
 ## [Khorg](https://github.com/jestersuave/ConanExilesNPCs/blob/master/Quests%20by%20Jester/Khorg.txt)
 
 Khorg is a bartender that sells food and drink for gold coins.
+
+## Lex, Medicine Man
+
+Lex is administering some assistance to wounded warriors. He is running low on supplies and needs 5 Healing Wraps and 5 Aloe Extract. He needs them in a hurry so the quest has a 3 hour timer.
