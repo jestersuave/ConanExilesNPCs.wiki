@@ -11,7 +11,8 @@ This will house some information on each Thespian created with a Mushi Editor. T
 **[Quests by JesterSuave](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Jester):**
 
 * Ken
-* Khorg
+* Khorg, Bartender
+* Lex, Medicine Man
 
 **[Quests by Powermogri2001](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Powermogri2001):**
 
