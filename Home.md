@@ -13,6 +13,7 @@ This will house some information on each Thespian created with a Mushi Editor. T
 * Ken
 * Khorg, Bartender
 * Lex, Medicine Man
+* Vanessa, Clever Girl
 
 **[Quests by Powermogri2001](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Powermogri2001):**
 
