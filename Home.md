@@ -33,3 +33,9 @@ This will house some information on each Thespian created with a Mushi Editor. T
 
 * Arena Master
 * Door Keeper
+
+**[Quests by Bunky](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Bunky)**
+If you're having trouble with the original Arena Master and Door Keeper, this fix helps.
+
+* Arena Master Fix
+* Door Man Fix
