@@ -29,12 +29,13 @@ This will house some information on each Thespian created with a Mushi Editor. T
 * Under Cover Spy
 * Hungry Field Spy
 
-**[Quests by Firespark81](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Firespark81)**
+**[Quests by Firespark81](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Firespark81)**:
 
 * Arena Master
 * Door Keeper
 
-**[Quests by Bunky](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Bunky)**
+**[Quests by Bunky](https://github.com/jestersuave/ConanExilesNPCs/wiki/Quests-by-Bunky)**:
+
 _If you're having trouble with the original Arena Master and Door Keeper, this fix helps._
 
 * Arena Master Fix
